@@ -1,0 +1,27 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# SQLite conversation history
+chat_history.db
+
+# ChromaDB local storage
+chroma_db/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
